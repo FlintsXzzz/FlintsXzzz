@@ -1,7 +1,9 @@
 # Faiz Satya
 
-Versi Bahasa Indonesia sekarang ada di README utama, bagian **Bahasa Indonesia**:
+Versi Bahasa Indonesia ada di README utama, bagian **Bahasa Indonesia**:
 
-→ [Buka README.md#bahasa-indonesia](README.md#bahasa-indonesia)
+→ [README.md → Bahasa Indonesia](README.md#bahasa-indonesia)
 
-The Indonesian version now lives inside the main README.
+The Indonesian version lives inside the main README:
+
+→ [README.md → Bahasa Indonesia](README.md#bahasa-indonesia)
